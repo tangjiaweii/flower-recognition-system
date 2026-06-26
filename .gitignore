@@ -1,0 +1,32 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset (large, users should download separately)
+flower_photos/
+
+# Trained model files (large binary)
+saved_models/
+*.pth
+
+# Generated outputs
+outputs/
+
+# Temporary uploads
+uploads/
+
+# Environment
+.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
